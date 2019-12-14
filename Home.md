@@ -1,3 +1,5 @@
 Welcome to the 2DOVR wiki!
 
 2017 12/13 mygm branch を作って，nekozarusanがコントリビュート
+
+<img src="https://latex.codecogs.com/gif.latex?\ddot{x}_j(t)=a\left\{\sum_k&space;V(r_{kj})-\dot{x}_j(t)&space;\right\}" />
