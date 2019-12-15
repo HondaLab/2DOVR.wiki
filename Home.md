@@ -9,7 +9,7 @@ j番目のロボット（粒子）の位置を
 
 <img src="https://latex.codecogs.com/gif.latex?\ddot{\vec{x}}_j(t)=a\left\{\sum_k&space;\vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t)&space;\right\}" />
 
-つまり，加速度を，自己の速度と最適速度の差から決めるというモデルです．
+つまり，加速度を自己の速度と最適速度の差から決めるというモデルです．
 <img src="https://latex.codecogs.com/gif.latex?a" />
 を感応度とよびます．
 感応度が正である場合，自己の速度を目標値，つまり最適毒度に近づけるように加速度を調節するモデルです．
