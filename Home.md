@@ -15,4 +15,4 @@ j番目のロボット（粒子）の位置を
 感応度が正である場合，自己の速度を目標値，つまり最適毒度に近づけるように加速度を調節するモデルです．
 
 ## 最適速度関数
-<img src="https://latex.codecogs.com/gif.latex?\vec{V}(\vec{r}_{kj},\dot{\vec{x}})=(1+\cos(\theta_{kj})) f(r_{kj}) \vec{n}_{kj})" />
+<img src="https://latex.codecogs.com/gif.latex?\vec{V}(\vec{r}_{kj},\dot{\vec{x}})=(1+\cos(\theta_{kj})) f(r_{kj})" />
