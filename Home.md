@@ -41,10 +41,11 @@ aを感応度とよびます．
 3つの項の掛け算で表されています．
 １番目の
 <img src="https://latex.codecogs.com/gif.latex?(1&plus;\cos&space;\theta_{kj})" title="(1+\cos \theta_{kj})" />
-と
+と3番目の
 <img src="https://latex.codecogs.com/gif.latex?\vec{n}_{kj}" title="\vec{n}_{kj}" />
 は後で述べます．
 
+上式の真ん中にある
 <img src="https://latex.codecogs.com/gif.latex?f(r_{kj})" title="f(r_{kj})" />
 が先に述べたOV関数の性質を表しています．  
 
