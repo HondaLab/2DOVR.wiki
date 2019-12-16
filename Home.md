@@ -48,7 +48,10 @@ aを感応度とよびます．
 <img src="https://latex.codecogs.com/gif.latex?f(r_{kj})" title="f(r_{kj})" />
 が先に述べたOV関数の性質を表しています．  
 
+
 <img src="https://latex.codecogs.com/gif.latex?f(r)=\alpha&space;(\tanh(r-b)&plus;c)" title="f(r)=\alpha (\tanh(r-b)+c)" />
+
+
 
 
 
