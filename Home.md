@@ -16,7 +16,9 @@ j番目のロボット（粒子）の位置を
 
 ## 最適速度関数
 上式の最適速度Vは，具体的に次式で与えられます．
+
 <img src="https://latex.codecogs.com/gif.latex?\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1&plus;\cos&space;\theta_{kj})&space;f(r_{kj})&space;\vec{n}_{kj}" title="\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}" />
+
 ここで，f(r)は，
 <img src="https://latex.codecogs.com/gif.latex?f(r)=\alpha&space;(\tanh(r-b)&plus;c)" title="f(r)=\alpha (\tanh(r-b)+c)" />
 
