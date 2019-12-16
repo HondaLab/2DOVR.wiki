@@ -23,8 +23,7 @@ j番目のロボット（粒子）の位置を
 <img src="https://latex.codecogs.com/gif.latex?\ddot{\vec{x}}_j(t)=a\left\{\sum_k&space;\vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t)&space;\right\}" />  
 
 
-  <img src="https://latex.codecogs.com/gif.latex?a" />
-を感応度とよびます．
+aを感応度とよびます．
 感応度が正である場合，自己の速度を目標値，つまり最適速度Vに近づけるように加速度を調節するモデルと言えます．
 
 ## 最適速度関数
