@@ -34,10 +34,15 @@ j番目のロボット（粒子）の位置を
 つまり，OV関数はシグモイド関数のような形を想定します．
 
 原理的にはどの様な関数を与えてもよいのですが，
-具体的に次式で与えられます．
+具体的にVは次式で与えられます．
 
 <img src="https://latex.codecogs.com/gif.latex?\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1&plus;\cos&space;\theta_{kj})&space;f(r_{kj})&space;\vec{n}_{kj}" title="\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}" />
 
-ここで，f(r)は，
+3つの式の掛け算で表されています．
+１番目の
+<img src="https://latex.codecogs.com/gif.latex?(1&plus;\cos&space;\theta_{kj})" title="(1+\cos \theta_{kj})" />
+は後で述べます．
+
+f(r)が先に述べたOV関数の性質をきじゅつしています．
 <img src="https://latex.codecogs.com/gif.latex?f(r)=\alpha&space;(\tanh(r-b)&plus;c)" title="f(r)=\alpha (\tanh(r-b)+c)" />
 
