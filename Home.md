@@ -38,7 +38,7 @@ j番目のロボット（粒子）の位置を
 
 <img src="https://latex.codecogs.com/gif.latex?\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1&plus;\cos&space;\theta_{kj})&space;f(r_{kj})&space;\vec{n}_{kj}" title="\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}" />
 
-3つの式の掛け算で表されています．
+3つの項の掛け算で表されています．
 １番目の
 <img src="https://latex.codecogs.com/gif.latex?(1&plus;\cos&space;\theta_{kj})" title="(1+\cos \theta_{kj})" />
 と
@@ -46,6 +46,8 @@ j番目のロボット（粒子）の位置を
 は後で述べます．
 
 <img src="https://latex.codecogs.com/gif.latex?f(r_{kj})" title="f(r_{kj})" />
-が先に述べたOV関数の性質をきじゅつしています．
+が先に述べたOV関数の性質を表しています．
+
 <img src="https://latex.codecogs.com/gif.latex?f(r)=\alpha&space;(\tanh(r-b)&plus;c)" title="f(r)=\alpha (\tanh(r-b)+c)" />
+
 
