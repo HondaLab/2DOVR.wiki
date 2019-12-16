@@ -22,13 +22,19 @@ j番目のロボット（粒子）の位置を
 
 <img src="https://latex.codecogs.com/gif.latex?\ddot{\vec{x}}_j(t)=a\left\{\sum_k&space;\vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t)&space;\right\}" />
 
-つまり，
 <img src="https://latex.codecogs.com/gif.latex?a" />
 を感応度とよびます．
-感応度が正である場合，自己の速度を目標値，つまり最適毒度に近づけるように加速度を調節するモデルです．
+感応度が正である場合，自己の速度を目標値，つまり最適速度Vに近づけるように加速度を調節するモデルと言えます．
 
 ## 最適速度関数
-上式の最適速度Vは，具体的に次式で与えられます．
+では，最適速度とはどういうものでしょうか？
+現実をイメージすると，車間距離が短い場合には速度を落とし，車間距離が大きくなってくると，速度を上げると
+思います．
+しかし最高速度には限界があるので，無制限に速度を上げるというのは現実的ではありません．
+つまり，OV関数はシグモイド関数のような形を想定します．
+
+原理的にはどの様な関数を与えてもよいのですが，
+具体的に次式で与えられます．
 
 <img src="https://latex.codecogs.com/gif.latex?\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1&plus;\cos&space;\theta_{kj})&space;f(r_{kj})&space;\vec{n}_{kj}" title="\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}" />
 
