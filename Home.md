@@ -20,7 +20,7 @@ j番目のロボット（粒子）の位置を
 と表すと，
 2次元OVモデルは下記の運動方程式で記述されます．
 
-<img src="https://latex.codecogs.com/gif.latex?\ddot{\vec{x}}_j(t)=a\left\{\sum_k&space;\vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t)&space;\right\}" />
+<img src="https://latex.codecogs.com/gif.latex?\ddot{\vec{x}}_j(t)=a\left\{\sum_k&space;\vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t)&space;\right\}" />  
 
 
 <img src="https://latex.codecogs.com/gif.latex?a" />
