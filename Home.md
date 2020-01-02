@@ -50,9 +50,9 @@ aを感応度とよびます．
 が先に述べたOV関数の性質を表しています．  
 
 
-<img src="https://latex.codecogs.com/gif.latex?f(r)=\alpha&space;(\tanh(r-b)&plus;c)" title="f(r)=\alpha (\tanh(r-b)+c)" />
+<img src="https://latex.codecogs.com/gif.latex?f(r)=\alpha&space;(\tanh(\beta(r-b))&plus;c)" title="f(r)=\alpha (\tanh(r-b)+c)" />
 
-
+この関数はs字型関数と言われたり，シグモイド型関数と呼ばれたりします．
 
 
 
