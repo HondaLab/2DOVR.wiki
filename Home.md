@@ -34,18 +34,17 @@ $a$を感応度とよびます．
 つまり，OV関数はシグモイド関数のような形を想定します．
 
 原理的にはどの様な関数を与えてもよいのですが，
-具体的に $V$ は次式で与えられます．
+具体的に $V(r_{kj},\theta_{kj})$ は次式で与えられます．
 
 ```math
 \vec{V}(r_{kj},\theta_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}
 ```
 
-
 3つの項の掛け算で表されています．
 １番目の
-<img src="https://latex.codecogs.com/gif.latex?(1&plus;\cos&space;\theta_{kj})" title="(1+\cos \theta_{kj})" />
+$(1+\cos \theta_{kj})$
 と3番目の
-<img src="https://latex.codecogs.com/gif.latex?\vec{n}_{kj}" title="\vec{n}_{kj}" />
+$\vec{n}_{kj}$
 は後で述べます．
 
 上式の真ん中にある
