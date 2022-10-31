@@ -20,7 +20,7 @@ j番目のロボット（粒子）の位置を $\vec{x}_j(t)$
 2次元OVモデルは下記の運動方程式で記述されます．
 
 ```math
-\ddot{\vec{x}}_j(t) = a \left\{ \sum_k \vec{V}(\vec{r}_{kj} , \dot{\vec{x}}_j)-\dot{\vec{x}}_j(t) \right\}  
+\ddot{\vec{x}}_j(t) = a \left\{ \sum_k \vec{V}(r_{kj} , \theta_{kj})-\dot{\vec{x}}_j(t) \right\}  
 ```
 
 $a$を感応度とよびます．
@@ -34,10 +34,10 @@ $a$を感応度とよびます．
 つまり，OV関数はシグモイド関数のような形を想定します．
 
 原理的にはどの様な関数を与えてもよいのですが，
-具体的にVは次式で与えられます．
+具体的に $V$ は次式で与えられます．
 
 ```math
-\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}
+\vec{V}(r_{kj},\theta_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}
 ```
 
 
