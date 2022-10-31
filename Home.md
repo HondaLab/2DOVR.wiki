@@ -2,7 +2,7 @@ Welcome to the 2DOVR wiki!
 
 
 ## 2次元最適速度(Optimal velocity) モデル
-[OVモデル](http://traffic.phys.cs.is.nagoya-u.ac.jp/%7Emstf/pdf/mstf2008-08.pdf)とは，交通流におけるクルマの運動を微分方程式で表したモデルです．
+[OVモデル](http://traffic.phys.cs.is.nagoya-u.ac.jp/%7Emstf/pdf/mstf2008-08.pdf)([1](http://traffic.phys.cs.is.nagoya-u.ac.jp/%7Emstf/pdf/mstf2014-15.pdf))とは，交通流におけるクルマの運動を微分方程式で表したモデルです．
 ひとことで言うと，加速度を自己の速度と最適速度の差から決めるというモデルです．
 
 当初1次元交通流において提唱され研究が進みました．
