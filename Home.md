@@ -2,6 +2,9 @@ Welcome to the 2DOVR wiki!
 
 
 ## 2次元最適速度(Optimal velocity) モデル
+([Instability of pedestrian flow and phase structure in a two-dimensional optimal velocity model](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.71.036121)
+Akihiro Nakayama, Katsuya Hasebe, and Yūki Sugiyama
+Phys. Rev. E 71, 036121 (2005) – Published 18 March 2005)
 [OVモデル](http://traffic.phys.cs.is.nagoya-u.ac.jp/%7Emstf/pdf/mstf2008-08.pdf)([1](http://traffic.phys.cs.is.nagoya-u.ac.jp/%7Emstf/pdf/mstf2014-15.pdf))とは，交通流におけるクルマの運動を微分方程式で表したモデルです．
 ひとことで言うと，加速度を自己の速度と最適速度の差から決めるというモデルです．
 
