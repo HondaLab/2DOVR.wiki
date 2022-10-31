@@ -19,13 +19,11 @@ j番目のロボット（粒子）の位置を $\vec{x}_j(t)$
 と表すと，
 2次元OVモデルは下記の運動方程式で記述されます．
 
-<img src="https://latex.codecogs.com/gif.latex?\ddot{\vec{x}}_j(t)=a\left\{\sum_k&space;\vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t)&space;\right\}" />  
-
 ```math
 \ddot{\vec{x}}_j(t) = a \left\{ \sum_k \vec{V}(\vec{r}_{kj} , \dot{\vec{x}}_j)-\dot{\vec{x}}_j(t) \right\}  
 ```
 
-aを感応度とよびます．
+$a$を感応度とよびます．
 感応度が正である場合，自己の速度を目標値，つまり最適速度Vに近づけるように加速度を調節するモデルと言えます．
 
 ## 最適速度関数
@@ -38,7 +36,10 @@ aを感応度とよびます．
 原理的にはどの様な関数を与えてもよいのですが，
 具体的にVは次式で与えられます．
 
-<img src="https://latex.codecogs.com/gif.latex?\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1&plus;\cos&space;\theta_{kj})&space;f(r_{kj})&space;\vec{n}_{kj}" title="\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}" />
+```math
+\vec{V}(r_{kj},\dot{\vec{x}}_{kj})=(1+\cos \theta_{kj}) f(r_{kj}) \vec{n}_{kj}
+```
+
 
 3つの項の掛け算で表されています．
 １番目の
