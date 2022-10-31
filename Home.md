@@ -21,7 +21,7 @@ j番目のロボット（粒子）の位置を $\vec{x}_j(t)$
 
 <img src="https://latex.codecogs.com/gif.latex?\ddot{\vec{x}}_j(t)=a\left\{\sum_k&space;\vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t)&space;\right\}" />  
 
-$$ \ddot{\vec{x}}_j(t)=a [ \sum_k \vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t) ] $$  
+$$ \ddot{\vec{x}}_{j}(t)=a [ \sum_k \vec{V}(\vec{r}_{kj},\dot{\vec{x}}_j)-\dot{\vec{x}}_j(t) ] $$  
 
 
 aを感応度とよびます．
